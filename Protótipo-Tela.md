@@ -12,7 +12,7 @@
 ![](https://i.imgur.com/QdsiUAa.png)
 
 ### Tela Produtos
-![](https://i.imgur.com/YxQ3evf.png)
+![](https://i.imgur.com/i70xKVv.png)
 
 ### Tela Insumos
 ![](https://i.imgur.com/d6Bvp49.png)
