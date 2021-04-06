@@ -1,4 +1,3 @@
-LINK FIGMA: https://www.figma.com/file/yccAfp5QMBjkYii44ZrvgE/FDI
 
 ### Tela Inicial
 ![](https://i.imgur.com/0ddmWdi.png)
@@ -16,3 +15,6 @@ LINK FIGMA: https://www.figma.com/file/yccAfp5QMBjkYii44ZrvgE/FDI
 ![](https://i.imgur.com/YxQ3evf.png)
 
 ### Tela Insumos
+![](https://i.imgur.com/d6Bvp49.png)
+
+LINK FIGMA: https://www.figma.com/file/yccAfp5QMBjkYii44ZrvgE/FDI
