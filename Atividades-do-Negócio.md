@@ -8,5 +8,6 @@
 ## Fornecedor<br>
 -Consulta demanda de insumos.<br>
 
-## Aplicativo de Delivery<br>
--Consultar se é possível fornecer o produto listado.<br>
+## Aplicativo de Delivery/Cliente<br>
+-Consultar disponibilidade do produto.<br>
+-Consultar pedidos ativos e antigos.<br>
