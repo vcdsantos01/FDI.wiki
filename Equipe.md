@@ -2,8 +2,8 @@
 
 ### VINICIUS PEREIRA
 **RA 22.119.005-1**<BR>
-MINI CURRICULO
+Aluno de Ciência da Computação no Centro Universitário FEI.
 
 ### VANESSA SANTOS
 **RA 22.119.075-9**<BR>
-MINI CURRICULO
+Aluna de Ciência da Computação no Centro Universitário FEI e analista júnior em modelagem no Itau Unibanco.
