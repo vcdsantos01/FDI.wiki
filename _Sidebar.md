@@ -7,6 +7,7 @@
 ### DIAGRAMAS
 * [FLUXO DE TRABALHO](https://github.com/vcdsantos01/FDI/wiki/Diagramas)
 * DE CLASSES
+* [CASOS DE USO](https://github.com/vcdsantos01/FDI/wiki/CASOS-DE-USO)
 
 ### PROTÓTIPO
 * [SITE](https://github.com/vcdsantos01/FDI/wiki/Prot%C3%B3tipo-Tela)
