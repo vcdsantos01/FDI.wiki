@@ -5,7 +5,6 @@
 * [EQUIPE](https://github.com/vcdsantos01/FDI/wiki/Equipe)
 
 ### DIAGRAMAS
-* [FLUXO DE TRABALHO](https://github.com/vcdsantos01/FDI/wiki/Diagramas)
 * [DIAGRAMA DE CLASSES](https://github.com/vcdsantos01/FDI/wiki/Diagrama-de-Classes)
 * [CASOS DE USO](https://github.com/vcdsantos01/FDI/wiki/CASOS-DE-USO)
 
