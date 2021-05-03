@@ -1,5 +1,4 @@
-![DIAGRAMA DE CLASSE](https://i.imgur.com/BetgbAX.png)<br>
-Mudar o link
+![DIAGRAMA DE CLASSE](https://imgur.com/bvkL5sT)<br>
 <br><br>
 ### DICIONÁRIO DE DADOS<br>
 * Classe Pessoa<br>
